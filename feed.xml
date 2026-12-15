@@ -1,0 +1,16 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>AI MAGNET</title>
+<link>https://YOUR-SITE.pages.dev/</link>
+<description>Experimental machine playground.</description>
+<language>en-us</language>
+<item>
+<title>AI MAGNET launched</title>
+<link>https://YOUR-SITE.pages.dev/</link>
+<description>The experimental machine playground is now available.</description>
+<guid>https://YOUR-SITE.pages.dev/#launch</guid>
+</item>
+</channel>
+</rss>
