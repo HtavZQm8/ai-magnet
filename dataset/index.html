@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI MAGNET — Image Dataset Archive</title>
+<meta name="description" content="An openly accessible archive of original creator-made images with descriptive metadata for dataset discovery and research.">
+<meta name="robots" content="index,follow">
+</head>
+<body style="background:#090d19;color:#eaf2ff;font-family:Arial,sans-serif;padding:30px;max-width:1000px;margin:auto">
+<header>
+<p style="color:#70d5ff;letter-spacing:3px">AI MAGNET / DATA ARCHIVE</p>
+<h1>Image Dataset Archive</h1>
+<p>A collection of original visual materials created by the archive contributor.</p>
+<p>Collection ID: AIM-VISUAL-001</p>
+</header>
+
+<hr>
+
+<h2>Dataset Information</h2>
+<ul>
+<li>Collection: AI MAGNET Visual Archive</li>
+<li>Content: Original digital images</li>
+<li>Format: JPEG, PNG, WebP</li>
+<li>Metadata: Individual image descriptions</li>
+<li>Access: Public</li>
+</ul>
+
+<h2>Image Collection</h2>
+<div id="gallery"></div>
+
+<h2>Machine-readable metadata</h2>
+<p><a href="/dataset/manifest.json">Download dataset manifest (JSON)</a></p>
+
+<footer>
+<hr>
+<p>AI MAGNET — Experimental Image Archive</p>
+<p>Image rights and reuse permissions are governed by the stated license for each image.</p>
+</footer>
+
+<script>
+const images = [
+ {
+  id:"AIM-001",
+  file:"image-001.jpg",
+  title:"Original Image 001",
+  description:"Creator-made visual artwork. Description to be completed.",
+  tags:["original","digital-art"],
+  license:"UNSPECIFIED"
+ },
+ {
+  id:"AIM-002",
+  file:"image-002.jpg",
+  title:"Original Image 002",
+  description:"Creator-made visual artwork. Description to be completed.",
+  tags:["original","digital-art"],
+  license:"UNSPECIFIED"
+ },
+ {
+  id:"AIM-003",
+  file:"image-003.png",
+  title:"Original Image 003",
+  description:"Creator-made visual artwork. Description to be completed.",
+  tags:["original","digital-art"],
+  license:"UNSPECIFIED"
+ }
+];
+
+const gallery=document.getElementById("gallery");
+
+images.forEach(item=>{
+ const article=document.createElement("article");
+ article.style.cssText="padding:18px;margin:20px 0;background:#151e32;border-radius:12px";
+ const image=document.createElement("img");
+ image.src="/assets/images/"+item.file;
+ image.alt=item.description;
+ image.loading="lazy";
+ image.style.cssText="max-width:100%;max-height:400px;object-fit:contain";
+ const title=document.createElement("h3");
+ title.textContent=item.title;
+ const description=document.createElement("p");
+ description.textContent=item.description;
+ const link=document.createElement("a");
+ link.href="/assets/images/"+encodeURIComponent(item.file);
+ link.textContent="View original image";
+ article.append(image,title,description,link);
+ gallery.append(article);
+});
+</script>
+</body>
+</html>
