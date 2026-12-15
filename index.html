@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AI MAGNET: an experimental playground of patterns, numbers, strange strings and machine-readable curiosities.">
+<meta name="robots" content="index,follow">
+<title>AI MAGNET — The Machine Playground</title>
+<style>
+:root{--bg:#080a14;--panel:#11182b;--line:#293653;--blue:#64d5ff;--purple:#ad8aff;--muted:#9aaac5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:#edf3ff;font:15px/1.7 system-ui,sans-serif}
+a{color:var(--blue);text-decoration:none}
+a:hover{color:white;text-decoration:underline}
+header{padding:75px 7%;background:radial-gradient(ellipse at 80% 20%,#34236c 0,transparent 42%),linear-gradient(130deg,#10284a,#080a14)}
+header h1{font-size:clamp(48px,9vw,92px);line-height:1;margin:22px 0;letter-spacing:-4px}
+header p{max-width:650px;color:#c1d0e8}
+main{max-width:1050px;margin:auto;padding:25px 20px}
+section{margin:48px 0;scroll-margin-top:20px}
+h2{font-size:25px}
+.tag{color:var(--blue);letter-spacing:3px;font-size:12px}
+.muted,small{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:19px;min-width:0}
+.card h3{margin-top:0;color:#d9eaff}
+input{width:100%;padding:14px;background:#10182a;color:white;border:1px solid var(--line);border-radius:9px;font-size:16px}
+button{background:#243b63;color:white;border:1px solid #45638e;border-radius:8px;padding:11px 16px;cursor:pointer}
+button:hover{background:#35558b}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#080e1b;border:1px solid var(--line);padding:16px;border-radius:9px;color:#a8e5ff}
+.output{min-height:65px;overflow-wrap:anywhere}
+.pill{display:inline-block;padding:4px 9px;border:1px solid #40517b;border-radius:20px;color:#b9caff;font-size:11px;margin:3px}
+footer{padding:35px 7%;border-top:1px solid var(--line);color:var(--muted)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+ <div class="tag">EXPERIMENTAL MACHINE PLAYGROUND · 001</div>
+ <h1>AI MAGNET<span style="color:#70cfff">.</span></h1>
+ <p>A strange corner of the internet. Patterns, numbers, random structures, digital curiosities and machine-readable experiments.</p>
+ <span class="pill">OPEN ACCESS</span>
+ <span class="pill">NO LOGIN</span>
+ <span class="pill">EXPERIMENTAL</span>
+</header>
+
+<main>
+<section>
+ <h2>Explore the machine zone</h2>
+ <input id="search" type="search" placeholder="Search experiments..." aria-label="Search experiments">
+ <p class="muted">20 experimental topics. Find something strange.</p>
+ <div class="grid" id="catalog">
+  <article class="card"><h3>01. Pattern Lab</h3><p>Repeating and irregular patterns.</p><a href="#e01">Explore →</a></article>
+  <article class="card"><h3>02. Number Field</h3><p>Sequences and numerical curiosities.</p><a href="#e02">Explore →</a></article>
+  <article class="card"><h3>03. String Generator</h3><p>Random text structures.</p><a href="#e03">Explore →</a></article>
+  <article class="card"><h3>04. Symbol Garden</h3><p>Symbol combinations.</p><a href="#e04">Explore →</a></article>
+  <article class="card"><h3>05. Binary Room</h3><p>Binary representations.</p><a href="#e05">Explore →</a></article>
+  <article class="card"><h3>06. Hexadecimal Space</h3><p>Base sixteen examples.</p><a href="#e06">Explore →</a></article>
+  <article class="card"><h3>07. Word Matrix</h3><p>Word combinations.</p><a href="#e07">Explore →</a></article>
+  <article class="card"><h3>08. Sequence Garden</h3><p>Simple sequence experiments.</p><a href="#e08">Explore →</a></article>
+  <article class="card"><h3>09. Color Codes</h3><p>Color values and patterns.</p><a href="#e09">Explore →</a></article>
+  <article class="card"><h3>10. Random Coordinates</h3><p>Abstract coordinate pairs.</p><a href="#e10">Explore →</a></article>
+  <article class="card"><h3>11. Data Shapes</h3><p>Structured data examples.</p><a href="#e11">Explore →</a></article>
+  <article class="card"><h3>12. Mini Dictionary</h3><p>Digital terminology.</p><a href="#e12">Explore →</a></article>
+  <article class="card"><h3>13. Logic Corner</h3><p>Basic logical expressions.</p><a href="#e13">Explore →</a></article>
+  <article class="card"><h3>14. Time Patterns</h3><p>Time formatting examples.</p><a href="#e14">Explore →</a></article>
+  <article class="card"><h3>15. Text Geometry</h3><p>ASCII arrangements.</p><a href="#e15">Explore →</a></article>
+  <article class="card"><h3>16. Number Conversions</h3><p>Base conversion examples.</p><a href="#e16">Explore →</a></article>
+  <article class="card"><h3>17. Tiny Hash Lab</h3><p>Example hash concepts.</p><a href="#e17">Explore →</a></article>
+  <article class="card"><h3>18. Link Maze</h3><p>A network of related experiments.</p><a href="#e18">Explore →</a></article>
+  <article class="card"><h3>19. Random Archive</h3><p>Collected random examples.</p><a href="#e19">Explore →</a></article>
+  <article class="card"><h3>20. Meta Zone</h3><p>About this experimental space.</p><a href="#e20">Explore →</a></article>
+ </div>
+</section>
+
+<section>
+ <h2>Random Generator</h2>
+ <div class="card">
+  <p>Generate a random experimental string.</p>
+  <button id="generate">GENERATE</button>
+  <pre class="output" id="randomOutput">Awaiting generation...</pre>
+ </div>
+</section>
+
+<section id="experiments">
+ <h2>Experimental Archive</h2>
+ <div class="grid">
+  <article class="card" id="e01"><h3>01. Pattern Lab</h3><p>ABABAB / AABBCC / ABCABC / ABCCBA</p><p>Repeating patterns can be described by their period and structure.</p></article>
+  <article class="card" id="e02"><h3>02. Number Field</h3><p>2, 4, 8, 16, 32, 64, 128</p><p>A sequence in which each term doubles the previous term.</p></article>
+  <article class="card" id="e03"><h3>03. String Generator</h3><p>ALPHA-07 / ZETA-22 / NOVA-103</p><p>Example labels generated from arbitrary text patterns.</p></article>
+  <article class="card" id="e04"><h3>04. Symbol Garden</h3><p>◇ ◆ ○ ● △ ▲ □ ■ ☆ ★</p><p>A collection of common geometric and decorative symbols.</p></article>
+  <article class="card" id="e05"><h3>05. Binary Room</h3><p>0000 0001 0010 0011 0100 0101</p><p>Binary numbers use two digits: zero and one.</p></article>
+  <article class="card" id="e06"><h3>06. Hexadecimal Space</h3><p>00 01 02 0A 0F 10 FF</p><p>Hexadecimal is a base-16 numbering system.</p></article>
+  <article class="card" id="e07"><h3>07. Word Matrix</h3><p>machine / signal / pattern / system / network</p><p>Example vocabulary for digital experiments.</p></article>
+  <article class="card" id="e08"><h3>08. Sequence Garden</h3><p>1, 1, 2, 3, 5, 8, 13, 21</p><p>This is the beginning of the Fibonacci sequence.</p></article>
+  <article class="card" id="e09"><h3>09. Color Codes</h3><p>#000000 · #FFFFFF · #00FFFF · #AA88FF</p><p>Hexadecimal color notation commonly uses six digits.</p></article>
+  <article class="card" id="e10"><h3>10. Random Coordinates</h3><p>(12, 48) · (-3, 19) · (0, 0)</p><p>Illustrative coordinate pairs, not geographic locations.</p></article>
+  <article class="card" id="e11"><h3>11. Data Shapes</h3><pre>{"type":"sample","active":true,"count":3}</pre><p>A simple JSON object.</p></article>
+  <article class="card" id="e12"><h3>12. Mini Dictionary</h3><p>Node: a point in a network.<br>Edge: a connection between nodes.<br>Protocol: a communication rule set.</p></article>
+  <article class="card" id="e13"><h3>13. Logic Corner</h3><p>TRUE AND TRUE = TRUE<br>TRUE AND FALSE = FALSE<br>NOT TRUE = FALSE</p></article>
+  <article class="card" id="e14"><h3>14. Time Patterns</h3><p>2026-01-01T00:00:00Z</p><p>ISO 8601 is a standard format for representing dates and times.</p></article>
+  <article class="card" id="e15"><h3>15. Text Geometry</h3><pre>+-------+
+|  AI   |
+|MAGNET |
++-------+</pre></article>
+  <article class="card" id="e16"><h3>16. Number Conversions</h3><p>Decimal 10 = Binary 1010 = Hexadecimal A</p></article>
+  <article class="card" id="e17"><h3>17. Tiny Hash Lab</h3><p>Hash functions map input data to fixed-size outputs. Different algorithms have different properties.</p></article>
+  <article class="card" id="e18"><h3>18. Link Maze</h3><p>Explore related experiments:</p><a href="#e01">Pattern Lab</a> · <a href="#e08">Sequence Garden</a> · <a href="#e11">Data Shapes</a></article>
+  <article class="card" id="e19"><h3>19. Random Archive</h3><p>001 / 014 / 027 / 103 / 256 / 512</p><p>Example collection of arbitrary numeric labels.</p></article>
+  <article class="card" id="e20"><h3>20. Meta Zone</h3><p>AI MAGNET is an independent experimental website exploring discoverability, machine-readable content and unusual digital patterns.</p><p>Content is experimental, not an authoritative reference.</p></article>
+ </div>
+</section>
+
+<section>
+ <h2>Discovery Links</h2>
+ <div class="card">
+  <p><a href="/llms.txt">LLMs.txt</a></p>
+  <p><a href="/sitemap.xml">XML Sitemap</a></p>
+  <p><a href="/feed.xml">RSS Feed</a></p>
+  <p><a href="/robots.txt">Robots Policy</a></p>
+ </div>
+</section>
+</main>
+
+<footer>
+ AI MAGNET · Experimental Machine Playground<br>
+ <small>Public experimental content. No automated access is guaranteed.</small>
+</footer>
+
+<script>
+const words=["MACHINE","SIGNAL","PATTERN","VECTOR","NOVA","QUANTUM","ORBIT","DELTA","PIXEL","SYSTEM"];
+const symbols=["◇","△","○","□","※","∴","⊕","∞"];
+document.getElementById("generate").addEventListener("click",()=>{
+ const pick=a=>a[Math.floor(Math.random()*a.length)];
+ const result=Array.from({length:12},()=>pick(words)+"-"+Math.floor(Math.random()*9999)+pick(symbols));
+ document.getElementById("randomOutput").textContent=result.join(" / ");
+});
+document.getElementById("search").addEventListener("input",e=>{
+ const q=e.target.value.toLowerCase();
+ document.querySelectorAll("#catalog .card").forEach(card=>{
+ card.hidden=!card.textContent.toLowerCase().includes(q);
+ });
+});
+</script>
+</body>
+</html>
