@@ -1,0 +1,34 @@
+
+{
+  "collection_id": "AIM-VISUAL-001",
+  "name": "AI MAGNET Visual Archive",
+  "description": "An archive of original creator-made visual artwork.",
+  "version": "1.0",
+  "created": "2026-12-15",
+  "images": [
+    {
+      "id": "AIM-001",
+      "file": "/assets/images/image-001.jpg",
+      "title": "Original Image 001",
+      "description": "Add an accurate description of this image.",
+      "tags": ["original", "digital-art"],
+      "license": "UNSPECIFIED"
+    },
+    {
+      "id": "AIM-002",
+      "file": "/assets/images/image-002.jpg",
+      "title": "Original Image 002",
+      "description": "Add an accurate description of this image.",
+      "tags": ["original", "digital-art"],
+      "license": "UNSPECIFIED"
+    },
+    {
+      "id": "AIM-003",
+      "file": "/assets/images/image-003.png",
+      "title": "Original Image 003",
+      "description": "Add an accurate description of this image.",
+      "tags": ["original", "digital-art"],
+      "license": "UNSPECIFIED"
+    }
+  ]
+}
