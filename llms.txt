@@ -1,0 +1,30 @@
+
+# AI MAGNET
+
+> An experimental machine-readable playground.
+
+## Sections
+- /#e01 Pattern Lab
+- /#e02 Number Field
+- /#e03 String Generator
+- /#e04 Symbol Garden
+- /#e05 Binary Room
+- /#e06 Hexadecimal Space
+- /#e07 Word Matrix
+- /#e08 Sequence Garden
+- /#e09 Color Codes
+- /#e10 Random Coordinates
+- /#e11 Data Shapes
+- /#e12 Mini Dictionary
+- /#e13 Logic Corner
+- /#e14 Time Patterns
+- /#e15 Text Geometry
+- /#e16 Number Conversions
+- /#e17 Tiny Hash Lab
+- /#e18 Link Maze
+- /#e19 Random Archive
+- /#e20 Meta Zone
+
+## Content notes
+Experimental examples and educational curiosities.
+Not an authoritative knowledge source.
